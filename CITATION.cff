@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: prodj
+repository-code: https://github.com/ASSERT-KTH/prodj
+authors:
+- family-names: Wachter
+  given-names: Julian
+- family-names: Tiwari
+  given-names: Deepika
+- family-names: Monperrus
+  given-names: Martin
+- family-names: Baudry
+  given-names: Benoit
+preferred-citation:
+  type: article
+  title: Serializing java objects in plain code
+  authors:
+  - family-names: Wachter
+    given-names: Julian
+  - family-names: Tiwari
+    given-names: Deepika
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Baudry
+    given-names: Benoit
+  year: 2026
+  journal: Journal of Systems and Software
+  doi: 10.1016/j.jss.2025.112721
+  url: https://arxiv.org/abs/2405.11294
+  identifiers:
+  - type: other
+    value: arXiv:2405.11294
